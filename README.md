@@ -1,4 +1,4 @@
-# [Faster-adapting marram grass for dune defence ] — ARIA Accelerated Adaptation Programme
+# Faster-adapting marram grass for dune defence  — ARIA Accelerated Adaptation Programme
 
 **Lead Institution / Lab:** [The University of Sheffield & Dunning Lab]  
 **Contacts:** [Postdoc/Technician Name & Email]  
@@ -9,12 +9,12 @@
 
 This repository condenses your project's metadata, sample records, and analysis workflows.
 
-### ✅ Put in This GitHub Repository:
+### Put in This GitHub Repository:
 * **`manifests/`**: 1) sample and 2) experiment and if applicable, 3) sequencing manifest files (`.tsv`, `.xlsx`)
 * **`scripts/`**: Analysis scripts (R, Python, Nextflow, Snakemake, Bash) and environment files (`environment.yml`, `renv.lock`).
 * **`README.md`**: Study overview, contacts, and repository accession links.
 
-### ❌ Do NOT Put in This GitHub Repository:
+### Do not Put in This GitHub Repository:
 * **Raw sequencing files** (`*.fastq.gz`, `*.bam`, `*.cram`) $\rightarrow$ Keep on HPC scratch/storage during analysis, and deposit into **ENA** (`PRJEB...`) when ready.
 * **Large raw instrument files or bulk archives** (`*.mzML`, `*.raw`, `*.zip`, files >50 MB) $\rightarrow$ Keep on your institutional OneDrive/shared/HPC drives during active work.
 
