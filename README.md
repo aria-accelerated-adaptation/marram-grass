@@ -32,7 +32,7 @@ Maintain this core layout (`manifests/` and `README.md` are required; add `scrip
 │   ├── COPO_MIAPPE_sample_manifest.xlsx  # Manifest file for samples
 │   ├── COPO_MIAPPE_experiment_manifest.xlsx     # Manifest file for experiments
 ├── scripts/                   # Reproducible analysis scripts and environment files
-
+```
 ---
 
 ## Need help
