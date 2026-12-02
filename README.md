@@ -1,27 +1,27 @@
 # Faster-adapting marram grass for dune defence
 
-**Lead Institution / Lab:** The University of Sheffield & Dunning Lab  
+**Institution(s) / Lab:** The University of Sheffield & Dunning Lab  
 **Contacts:** Postdoc/Technician Name & Email  
-**External Code Repository (if applicable):** Link to Lab GitHub Repo or `Hosted in this repo`  
-**ENA BioProject Accession (if applicable):** `Pending (e.g. PRJEBXXXXXX)`
+**External code repository (if applicable):** Link to Lab GitHub Repo or `Hosted in this repo`  
+**ENA BioProject accession (if applicable):** `Pending (e.g. PRJEBXXXXXX)`
 
 ---
 
 This repository condenses your project's metadata, sample records, and analysis workflows.
 
-### Put in This GitHub Repository:
+### Include these:
 * **`manifests/`**: 1) sample and 2) experiment and if applicable, 3) sequencing manifest files (`.tsv`, `.xlsx`)
 * **`scripts/`**: Analysis scripts (R, Python, Nextflow, Snakemake, Bash) and environment files (`environment.yml`, `renv.lock`).
 * **`README.md`**: Study overview, contacts, and repository accession links.
 
-### Do not Put in This GitHub Repository:
+### Do not include these here:
 * **Raw sequencing files** (`*.fastq.gz`, `*.bam`, `*.cram`) $\rightarrow$ Keep on HPC scratch/storage during analysis, and deposit into **ENA** (`PRJEB...`) when ready.
 * **Large raw instrument files or bulk archives** (`*.mzML`, `*.raw`, `*.zip`, files >50 MB) $\rightarrow$ Keep on your institutional OneDrive/shared/HPC drives during active work.
 
 
 ---
 
-## Repository Folder Structure
+## Repository structure
 
 Maintain this core layout (`manifests/` and `README.md` are required; add `scripts/`, or any other directory as needed for your project):
 
