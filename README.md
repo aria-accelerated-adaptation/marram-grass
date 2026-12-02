@@ -1,4 +1,4 @@
-# Faster-adapting marram grass for dune defence  — ARIA Accelerated Adaptation Programme
+# Faster-adapting marram grass for dune defence
 
 **Lead Institution / Lab:** [The University of Sheffield & Dunning Lab]  
 **Contacts:** [Postdoc/Technician Name & Email]  
