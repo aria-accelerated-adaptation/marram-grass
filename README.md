@@ -1,8 +1,8 @@
 # Faster-adapting marram grass for dune defence
 
-**Lead Institution / Lab:** [The University of Sheffield & Dunning Lab]  
-**Contacts:** [Postdoc/Technician Name & Email]  
-**External Code Repository (if applicable):** [Link to Lab GitHub Repo or `Hosted in this repo`]  
+**Lead Institution / Lab:** The University of Sheffield & Dunning Lab  
+**Contacts:** Postdoc/Technician Name & Email  
+**External Code Repository (if applicable):** Link to Lab GitHub Repo or `Hosted in this repo`  
 **ENA BioProject Accession (if applicable):** `Pending (e.g. PRJEBXXXXXX)`
 
 ---
