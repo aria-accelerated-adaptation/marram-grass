@@ -35,7 +35,7 @@ Maintain this core layout (`manifests/` and `README.md` are required; add `scrip
 ```
 ---
 
-## Need help
+## Need help?
   Email: ariata4@sheffield.ac.uk. 
   
   Training and resources: https://fair2-for-research-software.github.io/. 
