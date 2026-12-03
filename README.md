@@ -15,7 +15,7 @@ This repository condenses your project's metadata, sample records, and analysis 
 * **`README.md`**: Study overview, contacts, and repository accession links.
 
 ### Do not include these here:
-* **Raw sequencing files** (`*.fastq.gz`, `*.bam`, `*.cram`) $\rightarrow$ Keep on HPC scratch/storage during analysis, and deposit into a relevant repository via **COPO** (`PRJEB...`) when ready.
+* **Raw sequencing files** (`*.fastq.gz`, `*.bam`, `*.cram`) $\rightarrow$ Keep on HPC scratch/storage during analysis, and deposit into a relevant repository via **COPO** when ready.
 * **Large raw instrument files or bulk archives** (`*.mzML`, `*.raw`, `*.zip`, files >50 MB) $\rightarrow$ Keep on your institutional OneDrive/shared/HPC drives during active work and deposit into a relevant repository via **COPO** when ready.
 
 
